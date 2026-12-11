@@ -1,0 +1,6 @@
+{
+  "name": "منوی آنلاین کافه رستوران شهرزاد",
+  "description": "منوی آنلاین غذاها، نوشیدنی‌ها و آیتم‌های ویژه کافه رستوران شهرزاد",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
